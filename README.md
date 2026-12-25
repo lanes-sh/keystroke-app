@@ -6,7 +6,7 @@ Keystroke is a menu bar app for the Mac that plays a sound for every key you pre
 
 ## Download
 
-[**Keystroke.dmg**](https://github.com/lanes-sh/keystroke/releases/latest/download/Keystroke.dmg), for macOS 26 or later.
+[**Keystroke.dmg**](https://github.com/lanes-sh/keystroke-app/releases/latest/download/Keystroke.dmg), for macOS 26 or later.
 
 Open it, drag Keystroke into Applications, and open it there. It needs a licence, which covers three Macs:
 [get one](https://onekeystroke.com/buy). From then on it updates itself.
